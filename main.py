@@ -1,5 +1,7 @@
 ﻿def say_hello():
     print("hello everyone")
+    greet_white()
+    greet_black()
 
 
 def greet_white():
